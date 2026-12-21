@@ -1,0 +1,866 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 747,
+    "sha256": "36e5f4b8ab23be1074e8f837192796fc8ff5c9b99ca9d2e917b2b288f4ee61df",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": ".metadata",
+    "bytes": 1222,
+    "sha256": "46e8f0d145e0cf261df8972a9e347076ea76525ffa27065a899483df75c96b60",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ASSET_PROVENANCE.md",
+    "bytes": 1267,
+    "sha256": "d447c44c5a7512f34d0fb5d75f82ee13af4e25edfc65984729a50679f4258618",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "Fidgy_Replacement_Asset_Manifest.csv",
+    "bytes": 16028,
+    "sha256": "1db411d5c26a6bad57a3e4b67cd3f19523a5cf5c9009de198b36924fc11abcbe",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "README.md",
+    "bytes": 548,
+    "sha256": "cba08649deef597d2c2283864294a61e3f282c67d74ee201093f29d6970c9e3c",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "analysis_options.yaml",
+    "bytes": 1674,
+    "sha256": "04515c12ed5ad21d98e27351e2b82bee9e4e5dcee9e665daa00e5761b1479be8",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/.gitignore",
+    "bytes": 285,
+    "sha256": "6465544ea1ab74e4b02cfc786d7a26c35cd5fefad77aaa3b05b4e585f905cd7f",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/app/build.gradle",
+    "bytes": 1921,
+    "sha256": "09a89f9f62f790b69f24123bcff375701afc67db5609b214ed6a9e23f821e23e",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/app/src/debug/AndroidManifest.xml",
+    "bytes": 378,
+    "sha256": "30b0832ed8b92dfbd6ae2abfa939ccf26333d37600056b1572bd4a397a18a74b",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/app/src/main/AndroidManifest.xml",
+    "bytes": 1646,
+    "sha256": "2f6b4d1b368b62532a563c3c445034a09b019b6e063b7b3531a8f610c189028d",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java",
+    "bytes": 804,
+    "sha256": "ac951e151f6be1ffef2ab1800ecd1e5b9a288a2aa95242aa0c9ddd0821a00a72",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/majore/fidgy/MainActivity.kt",
+    "bytes": 121,
+    "sha256": "c1ba50077c52ffb27274001c2a896210695c547d07aad3d1dd9bd71cf8715c40",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/app/src/main/res/drawable/launch_background.xml",
+    "bytes": 434,
+    "sha256": "94433756fe10005ddd6fc55cc5c0b1e9f3c10b66a08ceac795ece6713d34e28a",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/app/src/main/res/drawable-v21/launch_background.xml",
+    "bytes": 438,
+    "sha256": "7ca6d5cec2169c5a98661a119db23a6f3399c8fef2256ff04f3a642831282478",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+    "bytes": 1434,
+    "sha256": "57c5deea0a38626db5445ca5c73dc8d686c4f5e90efcb6bd9a2ea392a3bb071c",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+    "bytes": 1021,
+    "sha256": "23c54c5d95b4528e08e3a12b7f4e37b4fbf5311a1c2f0962f648da468fe62acc",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+    "bytes": 1773,
+    "sha256": "8662ce040a66cf89f41080d4bb86e01f03de762c94e555fd976996b18e576f8a",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+    "bytes": 2578,
+    "sha256": "006e49bc6c831ba7855448788f35c495835d2ed6542768bf9579c273dc0f4abb",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "bytes": 3465,
+    "sha256": "b759accb22e0638dfa393a09c3c344276337fec0dd20edb91cfde509451f355c",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/app/src/main/res/values/styles.xml",
+    "bytes": 996,
+    "sha256": "937d7c82f539c72eb94fd3a3773f29b3d3fef1997213c92cb632298cedf4bda9",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/app/src/main/res/values-night/styles.xml",
+    "bytes": 995,
+    "sha256": "8c5bad5152f217e837519f9c15211d19f39bd45f5f67faf6dd81cb4b299e518f",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/app/src/profile/AndroidManifest.xml",
+    "bytes": 378,
+    "sha256": "30b0832ed8b92dfbd6ae2abfa939ccf26333d37600056b1572bd4a397a18a74b",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/build.gradle",
+    "bytes": 322,
+    "sha256": "018d24d1d0854b1c51dec6f13894c481fc13f3cf7c28c6ca5a7e0b4830039920",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/gradle/wrapper/gradle-wrapper.properties",
+    "bytes": 203,
+    "sha256": "d971d89684bb2742457f87178f7155beeb512fab865e1ef8b337bc3a55fae181",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/gradle.properties",
+    "bytes": 82,
+    "sha256": "b1e114bf6dc9c036895d0909014ffc9f6e8fe30cce98c109786f49bb3d29bcf4",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "android/settings.gradle",
+    "bytes": 724,
+    "sha256": "932769f8e4be4a75002cfe8b90b197f122c2e40659df7207dcc8141aa0f33d0c",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "assets/flame.svg",
+    "bytes": 579,
+    "sha256": "7493af940300e25be6060b2a70092bb3ee0e1ed8200248dd3f54691ee0c90c49",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "assets/gear.svg",
+    "bytes": 1155,
+    "sha256": "7047c6a262a933aa6950d9ca852df1da09faf689cd755bf605d79d1717709447",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "assets/hand_left.svg",
+    "bytes": 865,
+    "sha256": "d55bea30e74c468bcc353cc0f8858d8bd7b37d825b75242cbebdc87330890e08",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "assets/hand_right.svg",
+    "bytes": 915,
+    "sha256": "a8bc4fc3abd92205928018d1be82f0e1fbd696807e7a293d049fd67eb5845dca",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "assets/home.svg",
+    "bytes": 554,
+    "sha256": "201ad42efb21525cb88c9116bc018bd0b6b958cce0c775bac8eb32d710c702bd",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "assets/thumb.svg",
+    "bytes": 583,
+    "sha256": "47d2ed21d39be0a631831532247a4a43231de09f4218b8c19caab61944d3b280",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/.gitignore",
+    "bytes": 569,
+    "sha256": "37380775aeb2499662b7aca80f4ac4c95ae827c3ba2bfa179aa3e9af4812c623",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Flutter/AppFrameworkInfo.plist",
+    "bytes": 774,
+    "sha256": "1797aca3a5858cd677c45d8fb48258dce5925279c89d9c1d804912e5dc677dca",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Flutter/Debug.xcconfig",
+    "bytes": 107,
+    "sha256": "690b8a8b1ae15ddd29b241429963e971bbc6720ab22f154cf8cf6b085b6d4925",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Flutter/Release.xcconfig",
+    "bytes": 109,
+    "sha256": "75abb819a9de1e0e41c835e7307bc64a506cac25a9a5c0b0d8253fa1c3d5d422",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Podfile",
+    "bytes": 1414,
+    "sha256": "7f621aee8d0f5159a963cc184c658e980e95e58f9e2a4ed0c6a0858cb1ee4109",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Podfile.lock",
+    "bytes": 1305,
+    "sha256": "8c1bad061ed684d0a46d1958742a36a4cd2c9c4963b1c99370090e409e511855",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/AppDelegate.swift",
+    "bytes": 404,
+    "sha256": "186ecb7ba1ff44c1c0279ed0e497fb010c39cc939ec2f69b0ee0f652f7cf7a68",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json",
+    "bytes": 2519,
+    "sha256": "3b1e214f466ffedff74baa5598ad5c4421130eea6bc8d57b8fe23435e8280ae4",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+    "bytes": 20421,
+    "sha256": "12acd486fb83586e3f4db3f80c3f4df41f538446931864951948f310a1c40b58",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png",
+    "bytes": 541,
+    "sha256": "c2ebddda8d88e786e8eddd0366f387382e917c3c880fbc7506f43a844cf579a4",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png",
+    "bytes": 942,
+    "sha256": "62712abacf67fe1dc7a0420dcb8175fb432d8c6b652dc76bb0ba983c8a254068",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png",
+    "bytes": 1231,
+    "sha256": "50555183ca554a45a87018ff1c83c3bd55388940df1b18b131a871bd525d19d0",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png",
+    "bytes": 697,
+    "sha256": "2cf697604a10bf8d6e2892ce3413292fe14f543d17f129a9066af0f716766fe8",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png",
+    "bytes": 1182,
+    "sha256": "b7d6fc5f400bff21c4547d96a52fd14521675a0f5d93c753732e32a42f5d9d8e",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png",
+    "bytes": 1738,
+    "sha256": "bf1979b1a41d8b7820042b02ea6b1cb7b709ef1873e2bc9f0655bbba09571827",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png",
+    "bytes": 942,
+    "sha256": "62712abacf67fe1dc7a0420dcb8175fb432d8c6b652dc76bb0ba983c8a254068",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png",
+    "bytes": 1550,
+    "sha256": "2eefb1993f474762961fa44ab3efe0897317a6091ce7871cfe84c9b9704cd297",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png",
+    "bytes": 2186,
+    "sha256": "a76d36ef24a39d0460d25da35bac04c157bad3a2e6fc5759b7dbda4684a25959",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png",
+    "bytes": 2186,
+    "sha256": "a76d36ef24a39d0460d25da35bac04c157bad3a2e6fc5759b7dbda4684a25959",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png",
+    "bytes": 3245,
+    "sha256": "5dbd7ef231077cdae1cc3cb4e9ee093324369cd9a3c09c8871fa580dfeb7dc09",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png",
+    "bytes": 1478,
+    "sha256": "afaf410094c8c39f2bda653c1ee976d8256bbf8c48c9480da5d636f48da20572",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png",
+    "bytes": 2755,
+    "sha256": "b1fd37ec8dddd4b1de3e830d1ba89e7481e1f2a498c9bac1c0cc0045a533d0c8",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png",
+    "bytes": 2999,
+    "sha256": "dc0a6603119027497ed8faca47ce314d0304b35eca14ea715702bd8e718f04a3",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json",
+    "bytes": 391,
+    "sha256": "ccc7950fd5f5b82067c85f667940a9d59189151460761ece8098ca78daa19469",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png",
+    "bytes": 68,
+    "sha256": "93ae7d494fad0fb30cbf3ae746a39c4bc7a0f8bbf87fbb587a3f3c01f3c5ce20",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png",
+    "bytes": 68,
+    "sha256": "93ae7d494fad0fb30cbf3ae746a39c4bc7a0f8bbf87fbb587a3f3c01f3c5ce20",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png",
+    "bytes": 68,
+    "sha256": "93ae7d494fad0fb30cbf3ae746a39c4bc7a0f8bbf87fbb587a3f3c01f3c5ce20",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md",
+    "bytes": 336,
+    "sha256": "a985b626c4f7546a8ba392d135e9226c3547c8e2b46895f5f2bdf40d7b14ef9f",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Base.lproj/LaunchScreen.storyboard",
+    "bytes": 2377,
+    "sha256": "857e61203b3deafb05766d8fcda898b86a7cb6f3d5e385ecc9926c4d698215e9",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Base.lproj/Main.storyboard",
+    "bytes": 1605,
+    "sha256": "fd367b6c43006d61b730f674970dd48b9f662c8f2264e52ffc1558102a2c9f2d",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/GeneratedPluginRegistrant.h",
+    "bytes": 378,
+    "sha256": "a5f88cc6415d2e639d2cb549348b84e02a7fdd0261603b0063abef6fa11f075a",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/GeneratedPluginRegistrant.m",
+    "bytes": 529,
+    "sha256": "dd6f3d4015210b4a1112cd3a1e798b2ce3c1d4e260336edb8bd0ec2a24368244",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Info.plist",
+    "bytes": 1700,
+    "sha256": "4d766796d4acc13208dc6f10235cd0f22c8e0c47f16518d6eb47801f1a2781e6",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner/Runner-Bridging-Header.h",
+    "bytes": 38,
+    "sha256": "1a8d11d01d1cc92c650c9c9ed35299240052d4683a15a719a2315ef44185e074",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner.xcodeproj/project.pbxproj",
+    "bytes": 30288,
+    "sha256": "62d7afe3cc3c8f07852a0836593834232ce9a331515b905232974a0b50b4c94f",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+    "bytes": 135,
+    "sha256": "7f3b00b5c3fdb45242d7b87e1e5c4e25d1fa8129a16c94295ecc4e8ea2235c5f",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist",
+    "bytes": 238,
+    "sha256": "dfa0f9bb85b95ccba9c6811adadf8cb407fb5d52088e89db83ebc308ec448542",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings",
+    "bytes": 226,
+    "sha256": "11b247bc6796892d67c9a821d18604db4dd6a880981b34f38460b9866e6b247f",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme",
+    "bytes": 3647,
+    "sha256": "d56f41f29324d49d0c77a53262fe931e027a9af01ed87b97ba8d3d65af1c9551",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner.xcworkspace/contents.xcworkspacedata",
+    "bytes": 224,
+    "sha256": "465e6de5660384eb6832e8078920ba6cd5305c445cb29a24a86a2fda4aa6b67e",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist",
+    "bytes": 238,
+    "sha256": "dfa0f9bb85b95ccba9c6811adadf8cb407fb5d52088e89db83ebc308ec448542",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings",
+    "bytes": 226,
+    "sha256": "11b247bc6796892d67c9a821d18604db4dd6a880981b34f38460b9866e6b247f",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "ios/RunnerTests/RunnerTests.swift",
+    "bytes": 285,
+    "sha256": "5e8f4908dacea6f29b2a790e4d38bf5fded69096063f9a27a2f21584d62b30c0",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/domain/game_clock.dart",
+    "bytes": 3719,
+    "sha256": "8248b4e2bf093c9344bb949b757d49ac701441fb10e916425def20f0470148e6",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/domain/game_config.dart",
+    "bytes": 1384,
+    "sha256": "027177f2dbf0913b491d25ee514fdcb7797f3693ae3033aa953f1dcb72b17e32",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/domain/game_controller.dart",
+    "bytes": 7477,
+    "sha256": "8ab2236b761d1e0e679023a1efad053a931c2fd440402ea6ea9ad5e31af4b89f",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/domain/game_data.dart",
+    "bytes": 8149,
+    "sha256": "8345a73fc1e38e7de46b950253ec761d5e98437e02a8115d6da901090f91667e",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/domain/general_manager.dart",
+    "bytes": 2159,
+    "sha256": "c1a0e437637539895fae687d5f34e610b3aa2dcd55e9b75bd0e9a6c46383fd67",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/domain/practice_adaptation.dart",
+    "bytes": 4435,
+    "sha256": "96e75a479713c5389cc7f3f91660c7345147ac67ee9cef99a91065cc11cf44fc",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/domain/practice_layout_settings.dart",
+    "bytes": 2807,
+    "sha256": "ccce7bb8657c01aba116ae92f226f7ce2e3d67af8dcaf193a86602998163ca68",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/domain/session_record.dart",
+    "bytes": 20750,
+    "sha256": "953482f69da9989bedad1337975a1a10128d21ae7f184d41b2bbadc045d28154",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/domain/session_recorder.dart",
+    "bytes": 4437,
+    "sha256": "20bea884bba35b4fd6f00dff8346a765fcbe58dd143371b4a394bf3121fe9f72",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/domain/session_store.dart",
+    "bytes": 6677,
+    "sha256": "607ef64bfc25dc93d40e810f163c8d5d8ce6c973dc644ad58664e79d1e5bd7e5",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/ui/components/button_widget.dart",
+    "bytes": 1595,
+    "sha256": "a2134aacdb430ee0c9545a7e01639b84406d6e4f4090bf339e674af7247a87ba",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/ui/components/header_widget.dart",
+    "bytes": 2603,
+    "sha256": "4610846de8fccb7a18ddc82408db5b01a14e66cd90ec621e0a7fb36a3a27c9b8",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/ui/components/mydialog.dart",
+    "bytes": 2390,
+    "sha256": "6492c08b5b5a19014c548be6f8efb202a63e658d4c95ba1f7a373da9cbdef0be",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/ui/dialogs/game_over_dialog.dart",
+    "bytes": 1376,
+    "sha256": "e6993d45fe1ec1eb4c32f93d5b2bc5dffa51e85dcb37f5391f539bba0fde9ad9",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/ui/dialogs/level_completed_dialog.dart",
+    "bytes": 2619,
+    "sha256": "c02db987a5064e937d948e3540854ff9dd80e03f417d7e58a165c10909de322f",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/ui/dialogs/select_level_dialog.dart",
+    "bytes": 2536,
+    "sha256": "57343f7976a34ba4a055c6bb9fc4e903c1ce6032c707b57d5f8bbe265a8db3c7",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/ui/dialogs/start_game_dialog.dart",
+    "bytes": 857,
+    "sha256": "40ff93bc40b8f9ed8e29fe50a99ebfad427f5fb66cf3c3f73bf645db94157b01",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/ui/views/game_view.dart",
+    "bytes": 35438,
+    "sha256": "aa209685a9002871bf8069109b18cede2eea1794aeccdcfd28f787bb78617181",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/ui/views/home_view.dart",
+    "bytes": 3624,
+    "sha256": "afc76c476067037c19ff338210c0d42aed1bef0a39f57f9e0bc027c6ff331234",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/ui/views/score_board_view.dart",
+    "bytes": 4961,
+    "sha256": "86060a21639cdb7b1c460440510cd01fec7c11fa1ec07f5fa6780bce8c79fcdc",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/ui/views/select_difficulty_view.dart",
+    "bytes": 2406,
+    "sha256": "a73e5be69487b8cb9ccaa424518db9ba5a3e6f3981b9cd5928fc5f7e387418ad",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/ui/views/select_hand_view.dart",
+    "bytes": 3047,
+    "sha256": "44e08539afbc1144ec99d0761714df499b656869eb3b0161e9666e77bd9cd667",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/ui/views/session_history_view.dart",
+    "bytes": 10905,
+    "sha256": "e08e683cd849cf95a96668584338efeb43f9e8f49cd2d4d551b613f8fd4b30c1",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/application/ui/views/splash_view.dart",
+    "bytes": 1588,
+    "sha256": "3ab12d9a6590a2e3a05fb52c7c0f5a0feca1e5bde6e7acb558c431e0790f6402",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/common/data/app_data.dart",
+    "bytes": 99,
+    "sha256": "675dec23a40abe51e63ffc0b500b32f3dd8cfa0bf1bc4cb3b09dac25d784e2dd",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/common/data/app_exceptions.dart",
+    "bytes": 1182,
+    "sha256": "a53b74498704b109eabaae95f139d92455aff27d4b3e4ec8e3195e389c75e5b0",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/common/data/app_repository.dart",
+    "bytes": 1783,
+    "sha256": "c3c4dd01dce00d4bd13a0c28fa749a61305ff809715d8a32c11a848b4652d92f",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/common/domain/app_responses.dart",
+    "bytes": 507,
+    "sha256": "ce574b2996ff5e4a26c9a39f0e2f7ac83afb85a19e1b778f147c9b734e884dd6",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/common/domain/failure.dart",
+    "bytes": 1475,
+    "sha256": "6313fa0d37c9e50a83959bbba2065ab0286aeda8e78e5d2858768bb26e78009b",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/common/presentation/app_resources.dart",
+    "bytes": 434,
+    "sha256": "71e96bcde1c00282ddc9d6002c0e8eeb82268318190e0a3b9d1ce30fde29f209",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/common/presentation/app_view_builder.dart",
+    "bytes": 1947,
+    "sha256": "107aefc680f7dbfe390305239fe34a9a3937a093041e088b7e82c1006fb75086",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/common/presentation/app_view_model.dart",
+    "bytes": 3383,
+    "sha256": "acb83dd0f003e9f7199fa13ab873d23ad780bd0c22beb7c020c92938b22e66a4",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/common/presentation/presentation.dart",
+    "bytes": 238,
+    "sha256": "1b6c52e8290c367db2d62d8b06986efca206fa5aa10823fe81edc1cf27c3bd29",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/core/navigation/app_navigator.dart",
+    "bytes": 4175,
+    "sha256": "c3355769f36fc16d579b2d891eebc7ecc4f0c250c1cf704e4ef478b9b39927bc",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/core/navigation/app_navigator_stack.dart",
+    "bytes": 1582,
+    "sha256": "9a86691ebdc30dda9dee46715de733382f5ac4361491a03490a9157e0d9f4287",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/core/navigation/app_routes.dart",
+    "bytes": 1559,
+    "sha256": "18ca8a358b024e23bb867924f8c4674b3854812d8a58f12b7474b56b7371b6da",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/core/theming/app_colors.dart",
+    "bytes": 6071,
+    "sha256": "914a2a6fdbeed066147772d0b29703c0cd4494c676fb020675a9352719a6db70",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/core/theming/app_theme.dart",
+    "bytes": 1933,
+    "sha256": "ea71651d07c83475d3a056057b265a182abcad6ed3260da4e99931530eed725c",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/core/theming/sizing_ext.dart",
+    "bytes": 275,
+    "sha256": "452b7aaf3e4585cc79a17d924d53fd257d30e66c1557ff06f6faa8a487ea2dfb",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/main/application.dart",
+    "bytes": 1768,
+    "sha256": "e60700ffb9c413d0e67d5062e9d4b7e81f24958845ac9347fa0f3e4f05a01ed1",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/main/main.dart",
+    "bytes": 365,
+    "sha256": "10b179b42d7d91ade6de43e3e6b0f9c4b8660d1827a95f45b1bcab5e97bd004a",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/utilities/constants/constants.dart",
+    "bytes": 216,
+    "sha256": "aee4aeabf125b211d284b969e225bac42eb2ed397c11bcdd742ada4078073fda",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/utilities/constants/local_store_keys.dart",
+    "bytes": 212,
+    "sha256": "2a03a6810e3173e90fbb6d1d7a1927088894202a1e0090dbf2171ff0910f33f9",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/utilities/extensions/num_extension.dart",
+    "bytes": 2242,
+    "sha256": "97f93cba075bbbea2ca4fda95e3c3d275a54ee99435a2f99f3a77a32f7dd7afc",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/utilities/extensions/string_extension.dart",
+    "bytes": 136,
+    "sha256": "f6996e371ca0f6f377fbea06a7a8ccd122bf6f1337308a663d9431cfc6ef021d",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/utilities/input_formatters/amount_input_formatter.dart",
+    "bytes": 1157,
+    "sha256": "3013c5965f57af91f6351a073d89cddb7e68d2b5f43f3904475e8f397fa76257",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/utilities/input_formatters/date_input_formatter.dart",
+    "bytes": 1323,
+    "sha256": "617cdaa220f5546cbadc4cfc60ad01ac41ed8340d7df11f2d99f5d0a15093efe",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/utilities/input_formatters/social_security_number_formatter.dart",
+    "bytes": 1312,
+    "sha256": "f6845bfe2b3997e95b926aaa6b35c2bdc263f53d55548b4b97e94e27e047a918",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/utilities/mixins/custom_will_pop_scope_mixin.dart",
+    "bytes": 700,
+    "sha256": "a929b3840b657d99c8f888220d3363d8f5a32eb3382a61e7c524dced20b6612c",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/utilities/mixins/device_clipboard_mixin.dart",
+    "bytes": 456,
+    "sha256": "58743193bd571ff0260767a0f425fcb445eeb703a4a340d5f9b92c136274c2e5",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/utilities/mixins/device_orientation_mixin.dart",
+    "bytes": 774,
+    "sha256": "7a0fd96a3cc20ab9d795120d26222c3ed61b16a23785296e6af8cc5f995f04cf",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "lib/utilities/mixins/validator_mixin.dart",
+    "bytes": 2980,
+    "sha256": "4a965a0c17bc0a4c2e3caf233108b3e2ad89c46655267b67fe57d2b9b92196af",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "pubspec.lock",
+    "bytes": 13578,
+    "sha256": "323479773170d556e85cad502746d3e122c4406c69ce0703c254732811cbe932",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "pubspec.yaml",
+    "bytes": 1602,
+    "sha256": "f98e11024b5b9ed330594593614f5ba3b772a83c913b65bec48b5b5078477c2c",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "test/application/domain/game_clock_test.dart",
+    "bytes": 4115,
+    "sha256": "e5f8c1fddc3a65c4578454664d49b89dd6fff870687092ebf6b921773f1e81d1",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "test/application/domain/game_controller_test.dart",
+    "bytes": 8729,
+    "sha256": "d24abcd241e56873bc750db26376848aba0d55baa465990c2efa20a88b3db8f1",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "test/application/ui/game_view_test.dart",
+    "bytes": 15044,
+    "sha256": "3de830947751fe957135f62840d2530f1ef08b5c6a06d1528957fee8ac6639a2",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "test/game_data_test.dart",
+    "bytes": 9339,
+    "sha256": "2a0a2d8ac388e09dbdd0cb70da48a7b19f900b89ae9acb99f7f61f0ce9188d4c",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "test/practice_adaptation_test.dart",
+    "bytes": 5055,
+    "sha256": "8a04da2a59e0e7e061dc76b8fc1fb8b2519253a702491e16d45fa61fd5dd54eb",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "test/practice_layout_test.dart",
+    "bytes": 3926,
+    "sha256": "b705b2a4791240aa44db87ac08a776e79c2af30af57da88272408c57a8de2155",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "test/session_record_test.dart",
+    "bytes": 9089,
+    "sha256": "d97155c9fd9b50e3b2c0e631123ec5534ca26f7add90cdc3eab8829294215877",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "test/session_store_test.dart",
+    "bytes": 7255,
+    "sha256": "e8e14c95fb61ecd5ca30bf2aef4a2cf0c52335d48c5efd7d966323a2d5f50c75",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "web/favicon.png",
+    "bytes": 448,
+    "sha256": "443b7a08d2aea1ea21564a1eca787a713b5cd59db63b2a88f8c3248c24500618",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "web/icons/Icon-192.png",
+    "bytes": 3465,
+    "sha256": "b759accb22e0638dfa393a09c3c344276337fec0dd20edb91cfde509451f355c",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "web/icons/Icon-512.png",
+    "bytes": 9443,
+    "sha256": "ef71d45ca72f076568fd6156d74325810e990ba99f4a4b47ef0f92ab7c41354a",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "web/icons/Icon-maskable-192.png",
+    "bytes": 3465,
+    "sha256": "b759accb22e0638dfa393a09c3c344276337fec0dd20edb91cfde509451f355c",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "web/icons/Icon-maskable-512.png",
+    "bytes": 9443,
+    "sha256": "ef71d45ca72f076568fd6156d74325810e990ba99f4a4b47ef0f92ab7c41354a",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "web/index.html",
+    "bytes": 1280,
+    "sha256": "b21bbda30fa6a871b7c84992ccf1b5c4a83c235ff1ef904d855175cd5a2cf828",
+    "nativeAndWebBuildCopyMatches": true
+  },
+  {
+    "path": "web/manifest.json",
+    "bytes": 906,
+    "sha256": "26fa130eb380012679ba7014c584f170e76c60309817a40b79505bc9e77d4f35",
+    "nativeAndWebBuildCopyMatches": true
+  }
+]
